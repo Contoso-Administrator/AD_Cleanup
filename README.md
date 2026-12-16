@@ -31,6 +31,7 @@ flowchart LR
 
 <br />
 Example of the one-line summary for email reporting:
+
 ```
 Computers Deleted: 4 | Errors Encountered: No
 ```
@@ -139,6 +140,7 @@ Detailed logging is saved in `$LogDir` with the name `AD_Cleanupyyyy_MMdd.log`. 
 ---
 
 <h3>Requirements</h3>
+
 >- Windows PowerShell 5.1 or higher
 >- ActiveDirectory module (RSAT: Active Directory Domain Services tools)
 >- Rights to read replication metadata and delete computer objects, plus their child objects, in the target OU
