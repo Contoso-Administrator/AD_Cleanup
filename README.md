@@ -43,7 +43,7 @@ Computers Deleted: 4 | Errors Encountered: No
 
 ## Usage
 
-AD_Cleanup has no parameters. Every setting is in the configuration block at the top of the script, and these variables can be changed if the target OU, threshold or output locations need to be different.
+AD_Cleanup has no parameters. Every setting is in the configuration block at the top of the script, and these variables can be changed if the target OU, threshold or output locations need to be different. Folders for Reporting and Logging must be created prior to running this script.
 
 <br />
 
@@ -109,8 +109,8 @@ Detailed logging is saved in `$LogDir` with the name `AD_Cleanupyyyy_MMdd.log`. 
 | `ERROR` | Module, domain controller or OU query failure, metadata lookup failure or failed deletion |
 
 <br />
-
 Example of the logs:
+
 ```
 2026-12-09 02:00:01 [INFO] Script started. SearchBase: OU=Undiscovered Machines,... | Scope: Subtree | Threshold: 60 days
 2026-12-09 02:00:02 [INFO] Using domain controller: DC01.ccstenn.com
