@@ -83,7 +83,7 @@ AD_Cleanup has no parameters. Every setting is in the configuration block at the
     </tr>
     <tr>
       <td><code>$ReportDir</code></td>
-      <td><code>C:\Program Files (x86)\<br>Tanium\Tanium Client\<br>AD_Cleanup</code></td>
+      <td><code>C:\AD_Cleanup</code></td>
       <td>Folder for the one-line<br>summary report, which<br>Tanium collects for the email</td>
       <td><a href="https://github.com/Contoso-Administrator/" target="_blank">line 5</a></td>
     </tr>
