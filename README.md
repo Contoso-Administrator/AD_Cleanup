@@ -43,7 +43,7 @@ Computers Deleted: 4 | Errors Encountered: No
 
 ## Usage
 
-AD_Cleanup has no parameters. Every setting is in the configuration block at the top of the script, and these variables can be changed if the target OU, threshold or output locations need to be different. Folders for Reporting and Logging must be created prior to running this script.
+AD_Cleanup has no parameters. Every setting is in the configuration block at the top of the script, and these variables can be changed if the target OU, threshold or output locations need to be different.
 
 <br />
 
@@ -98,7 +98,7 @@ When scheduling the script in Task Scheduler, set it to run as a service account
 
 ## Logging
 
-Detailed logging is saved in `$LogDir` with the name `AD_Cleanupyyyy_MMdd.log`. Each day's runs go to their own log file, and runs on the same day are added to that day's log. Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`. The summary report is saved in `$ReportDir` as `AD_Cleanup.log`. It contains a single plain-text line and is overwritten on every run, so it always reflects the latest result.
+Detailed logging is saved in `$LogDir` with the name `AD_Cleanupyyyy_MMdd.log`. Each day's runs go to their own log file, and runs on the same day are added to that day's log. Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`. The summary report is saved in `$ReportDir` as `AD_Cleanup.log`. It contains a single plain-text line and is overwritten on every run, so it always reflects the latest result. Folders for Reporting and Logging must be created prior to running this script.
 
 <br />
 
