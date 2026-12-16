@@ -91,8 +91,8 @@ AD_Cleanup has no parameters. Every setting is in the configuration block at the
 </table>
 
 <br />
-
-When scheduling the script in Task Scheduler, set it to run as a service account with the required AD permissions and select **Run whether user is logged on or not**.
+> [!TIP]
+> When scheduling the script in Task Scheduler, set it to run as a service account with the required AD permissions and select **Run whether user is logged on or not**.
 
 <br />
 
