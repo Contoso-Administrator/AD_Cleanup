@@ -1,5 +1,3 @@
-A silent PowerShell tool that deletes Active Directory computer objects (along with associated BitLocker objects) that have been in a designated OU for more than 60 days. The script uses AD replication metadata to confirm how long each computer has been in the OU, then removes every computer over the threshold. It records every action to a timestamped log and writes a one-line summary report that can be used for email alerting. It runs with no prompts or console output, so it's built for unattended use through Task Scheduler or an RMM.
-
 ```
 ╔══════════════════════════════════════════════════════════════════════════╗
 ║                                                                          ║
@@ -14,7 +12,9 @@ A silent PowerShell tool that deletes Active Directory computer objects (along w
 ║                            Computer Cleanup                              ║
 ╚══════════════════════════════════════════════════════════════════════════╝
 ```
+<br />
 
+A silent PowerShell tool that deletes Active Directory computer objects (along with associated BitLocker objects) that have been in a designated OU for more than 60 days. The script uses AD replication metadata to confirm how long each computer has been in the OU, then removes every computer over the threshold. It records every action to a timestamped log and writes a one-line summary report that can be used for email alerting. It runs with no prompts or console output, so it's built for unattended use through Task Scheduler or an RMM.
 <br />
 
 ## Methodology
