@@ -67,7 +67,7 @@ AD_Cleanup has no parameters. Every setting is in the configuration block at the
       <td><code>$Days</code></td>
       <td><code>60</code></td>
       <td>Number of days a computer<br>can stay in the OU before<br>it's deleted</td>
-      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23" target="_blank">line 23</a>](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23)</td>
+      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23" target="_blank">line 23</a></td>
     </tr>
     <tr>
       <td><code>$SearchScope</code></td>
