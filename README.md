@@ -110,6 +110,7 @@ Detailed logging is saved in `$LogDir` with the name `AD_Cleanupyyyy_MMdd.log`. 
 
 <br />
 
+Example of the logs:
 ```
 2026-12-09 02:00:01 [INFO] Script started. SearchBase: OU=Undiscovered Machines,... | Scope: Subtree | Threshold: 60 days
 2026-12-09 02:00:02 [INFO] Using domain controller: DC01.ccstenn.com
