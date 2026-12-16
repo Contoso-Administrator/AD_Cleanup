@@ -95,6 +95,7 @@ AD_Cleanup has no parameters. Every setting is in the configuration block at the
 When scheduling the script in Task Scheduler, set it to run as a service account with the required AD permissions and select **Run whether user is logged on or not**.
 
 <br />
+
 ## Logging
 
 Detailed logging is saved in `$LogDir` with the name `AD_Cleanupyyyy_MMdd.log`. Each day's runs go to their own log file, and runs on the same day are added to that day's log. Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`. The summary report is saved in `$ReportDir` as `AD_Cleanup.log`. It contains a single plain-text line and is overwritten on every run, so it always reflects the latest result.
