@@ -61,31 +61,31 @@ AD_Cleanup has no parameters. Every setting is in the configuration block at the
       <td><code>$SearchBase</code></td>
       <td><code>"OU=Undiscovered Machines,<br>OU=Computers,<br>OU=Workstations,<br>OU=Corp,<br>DC=contoso,<br>DC=com"</code></td>
       <td>Distinguished name of the<br>OU to clean up</td>
-      <td><a href="https://github.com/Contoso-Administrator/" target="_blank">line 1</a></td>
+      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L22" target="_blank">line 22</a></td>
     </tr>
     <tr>
       <td><code>$Days</code></td>
       <td><code>60</code></td>
       <td>Number of days a computer<br>can stay in the OU before<br>it's deleted</td>
-      <td><a href="https://github.com/Contoso-Administrator/" target="_blank">line 2</a></td>
+      <td>[<a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23" target="_blank">line 23</a>](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23)</td>
     </tr>
     <tr>
       <td><code>$SearchScope</code></td>
       <td><code>Subtree</code></td>
       <td><code>OneLevel</code> = top-level OU only<br><code>Subtree</code> = includes sub-OUs</td>
-      <td><a href="https://github.com/Contoso-Administrator/" target="_blank">line 3</a></td>
+      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L24" target="_blank">line 24</a></td>
     </tr>
     <tr>
       <td><code>$LogDir</code></td>
       <td><code>C:\Users\Public\<br>Desktop\AD_Cleanup</code></td>
       <td>Folder for the detailed<br>log files, each with<br>a timestamp</td>
-      <td><a href="https://github.com/Contoso-Administrator/" target="_blank">line 4</a></td>
+      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L25)" target="_blank">line 25</a></td>
     </tr>
     <tr>
       <td><code>$ReportDir</code></td>
       <td><code>C:\AD_Cleanup</code></td>
       <td>Folder for the one-line<br>summary report, which<br>Tanium collects for the email</td>
-      <td><a href="https://github.com/Contoso-Administrator/" target="_blank">line 5</a></td>
+      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L26" target="_blank]">line 26</a></td>
     </tr>
   </tbody>
 </table>
