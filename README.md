@@ -15,7 +15,7 @@
 <br />
 
 A silent PowerShell tool that deletes Active Directory computer objects (along with associated BitLocker objects) that have been in a designated OU for more than 60 days. The script uses AD replication metadata to confirm how long each computer has been in the OU, then removes every computer over the threshold. It records every action to a timestamped log and writes a one-line summary report that can be used for email alerting. It runs with no prompts or console output, so it's built for unattended use through Task Scheduler or an RMM.
-<br />
+<br /><br />
 
 ## Methodology
 
@@ -40,6 +40,8 @@ Computers Deleted: 4 | Errors Encountered: No
 
 > [!WARNING]
 > This script permanently deletes AD objects and associated child records **without confirmation**. If the **Recycle Bin** is not enabled in your domain, the deleted objects cannot be easily restored. Test first by adding `-WhatIf` to `Remove-ADObject` in <a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L140" target="_blank">line 140</a>.
+
+<br />
 
 ## Usage
 
@@ -102,6 +104,8 @@ Example of the logs:
 
 > [!NOTE]
 > A failed replication metadata lookup for an individual computer is logged and causes the report to show `Errors Encountered: Yes`, but it does **not** change the exit code. That computer is skipped for the run.
+
+<br />
 
 ---
 
