@@ -36,7 +36,7 @@ Example of the one-line summary for email reporting:
 Computers Deleted: 4 | Errors Encountered: No
 ```
 
-Please note that folders for both logging and reporting must be made prior to running this script as this script will stop if logs/reporting cannot be created (or if any other process fails).
+Please note that folders for both logging (`$LogDir`) and reporting (`$ReportDir`) must be made prior to running this script as this script will stop if logs/reporting cannot be created (or if any other process fails).
 
 <br />
 
