@@ -39,7 +39,7 @@ Computers Deleted: 4 | Errors Encountered: No
 <br />
 
 > [!WARNING]
-> This script permanently deletes AD objects and associated child records **without confirmation**. If the **Recycle Bin** is not enabled in your domain, the deleted objects cannot be easily restored. Test first by adding `-WhatIf` to `Remove-ADObject` in <a href="https://github.com/Contoso-Administrator/" target="_blank">line 0</a>.
+> This script permanently deletes AD objects and associated child records **without confirmation**. If the **Recycle Bin** is not enabled in your domain, the deleted objects cannot be easily restored. Test first by adding `-WhatIf` to `Remove-ADObject` in <a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L0" target="_blank">line 0</a>.
 
 ## Usage
 
@@ -47,48 +47,13 @@ AD_Cleanup has no parameters. Every setting is in the configuration block at the
 
 <br />
 
-<table>
-  <thead>
-    <tr>
-      <th>Variable</th>
-      <th>Default</th>
-      <th>Description</th>
-      <th>Location</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><code>$SearchBase</code></td>
-      <td><code>"OU=Undiscovered Machines,<br>OU=Computers,<br>OU=Workstations,<br>OU=Corp,<br>DC=contoso,<br>DC=com"</code></td>
-      <td>Distinguished name of the<br>OU to clean up</td>
-      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L22" target="_blank">line 22</a></td>
-    </tr>
-    <tr>
-      <td><code>$Days</code></td>
-      <td><code>60</code></td>
-      <td>Number of days a computer<br>can stay in the OU before<br>it's deleted</td>
-      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23" target="_blank">line 23</a></td>
-    </tr>
-    <tr>
-      <td><code>$SearchScope</code></td>
-      <td><code>Subtree</code></td>
-      <td><code>OneLevel</code> = top-level OU only<br><code>Subtree</code> = includes sub-OUs</td>
-      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L24" target="_blank">line 24</a></td>
-    </tr>
-    <tr>
-      <td><code>$LogDir</code></td>
-      <td><code>C:\Users\Public\<br>Desktop\AD_Cleanup</code></td>
-      <td>Folder for the detailed<br>log files, each with<br>a timestamp</td>
-      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L25)" target="_blank">line 25</a></td>
-    </tr>
-    <tr>
-      <td><code>$ReportDir</code></td>
-      <td><code>C:\AD_Cleanup</code></td>
-      <td>Folder for the one-line<br>summary report, which<br>Tanium collects for the email</td>
-      <td><a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L26" target="_blank]">line 26</a></td>
-    </tr>
-  </tbody>
-</table>
+| Variable | Default | Description | Location |
+|---|---|---|---|
+| `$SearchBase` | <code>"OU=Undiscovered Machines,<br>OU=Computers,<br>OU=Workstations,<br>OU=Corp,<br>DC=contoso,<br>DC=com"</code> | Distinguished name of the<br>OU to clean up | [line 22](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L22) |
+| `$Days` | `60` | Number of days a computer<br>can stay in the OU before<br>it's deleted | [line 23](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L23) |
+| `$SearchScope` | `Subtree` | `OneLevel` = top-level OU only<br>`Subtree` = includes sub-OUs | [line 24](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L24) |
+| `$LogDir` | <code>C:\Users\Public\<br>Desktop\AD_Cleanup</code> | Folder for the detailed<br>log files, each with<br>a timestamp | [line 25](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L25) |
+| `$ReportDir` | `C:\AD_Cleanup` | Folder for the one-line<br>summary report, which<br>Tanium collects for the email | [line 26](https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L26) |
 
 <br />
 
