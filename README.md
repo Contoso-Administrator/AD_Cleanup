@@ -39,7 +39,7 @@ Computers Deleted: 4 | Errors Encountered: No
 <br />
 
 > [!WARNING]
-> This script permanently deletes AD objects and associated child records **without confirmation**. If the **Recycle Bin** is not enabled in your domain, the deleted objects cannot be easily restored. Test first by adding `-WhatIf` to `Remove-ADObject` in <a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L40" target="_blank">line 140</a>.
+> This script permanently deletes AD objects and associated child records **without confirmation**. If the **Recycle Bin** is not enabled in your domain, the deleted objects cannot be easily restored. Test first by adding `-WhatIf` to `Remove-ADObject` in <a href="https://github.com/Contoso-Administrator/AD_Cleanup/blob/c4c4d48d7eda620ae750921dca8ea0bd59b1e478/AD_Cleanup.ps1#L140" target="_blank">line 140</a>.
 
 ## Usage
 
